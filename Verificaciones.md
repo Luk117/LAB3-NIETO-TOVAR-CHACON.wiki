@@ -51,4 +51,40 @@ Switch 2 tambien tomo las configuraciones realizadas
 
 ![image](https://user-images.githubusercontent.com/78616272/160509869-bf171465-771a-4f7a-aec8-6a0e7e3bea4e.png)
 
+### 5.Verifique que haya conectividad entre las PCs pertenecientes a la red LAN. ¿Qué comandos TCP/IP debe  utilizar? ¿Los PCs tienen conectividad con su puerta de enlace? ¿Por qué? Capture la verificación realizada y documente lo encontrado
+
+Para hacer esto desde el cmd de cada equipo podemos usar el comando ping con la ip del equipo al cual queremos probar la conexión. A continuación se hará la demostración comprobando la conexión del PC1 a todos los otros equipos, mostrando que los paquetes se reciben exitosamente y por ende hay conexión.
+
+Así como se conecta el PC1 a cualquier equipo, el resto de terminales pueden hacerle ping a cualquier otro equipo con su ip
+
+PC1 A PC2
+
+![image](https://user-images.githubusercontent.com/78616272/160513536-48fa799c-e6d8-4d99-b7f9-5e584bb5fe9a.png)
+
+PC1 A PC3
+
+![image](https://user-images.githubusercontent.com/78616272/160513611-9c938ae9-3d60-422c-9991-1fc5659eb60d.png)
+
+PC1 A PC4
+
+![image](https://user-images.githubusercontent.com/78616272/160513682-4dccaa2b-7fc7-4303-827e-a4e926f0297a.png)
+
+PC1 A PC5
+
+![image](https://user-images.githubusercontent.com/78616272/160513765-fe0af95d-d321-42e1-83a7-9039a9c40a1e.png)
+
+PC1 A PC6
+
+![image](https://user-images.githubusercontent.com/78616272/160513929-3dae7979-1b44-43d6-99b8-ab81ad8ece1a.png)
+
+PC1 A una direccion que no existe para probar que la conexion es autentica
+
+![image](https://user-images.githubusercontent.com/78616272/160514019-9d13115f-7cfa-4860-b6ab-ef9f8323826e.png)
+
+
+
+
+
+
+
 
