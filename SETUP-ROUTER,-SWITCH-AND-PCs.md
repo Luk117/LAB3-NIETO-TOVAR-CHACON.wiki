@@ -2,6 +2,7 @@
 SW 2:
 
 Cambio de nombre:
+
 ![image](https://user-images.githubusercontent.com/78616272/160504835-3f9fead7-e132-4582-b0ec-8f0a8debd3cd.png)
 
 Setup Banner:
@@ -11,17 +12,21 @@ Setup Banner:
 
 Console password
 password
+
 ![image](https://user-images.githubusercontent.com/78616272/160504944-ec1ff6b2-e2b0-4d39-94ef-c268f40eeea3.png)
 
 Contraseña de SW2
 password2
+
 ![image](https://user-images.githubusercontent.com/78616272/160505334-8304ef19-db06-44b1-aeb1-4b9d75aae45a.png)
 
 Setup ip
 192.168.1.1 255.255.255.0
+
 ![image](https://user-images.githubusercontent.com/78616272/160506185-15dc76da-9017-4c3d-b45a-a10424d1eca7.png)
 
 default gateway:
+
 ![image](https://user-images.githubusercontent.com/78616272/160507655-ee0e60e0-2a23-48ef-9406-ad56bc9b9909.png)
 
 
@@ -35,9 +40,11 @@ Configurar ip
 
 Ethernet:
 la x cambia por 4 al ser el numero de nuestro grupo
+
 ![image](https://user-images.githubusercontent.com/78616272/160506861-510baab9-8922-4d02-ab48-26e355590c1b.png)
 
 Loopback:
+
 ![image](https://user-images.githubusercontent.com/78616272/160507291-bb10b6d4-c29b-4c79-a629-7514afcf1b2d.png)
 
 
