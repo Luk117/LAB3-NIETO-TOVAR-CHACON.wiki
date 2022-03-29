@@ -18,3 +18,27 @@ PC1
 
 ![image](https://user-images.githubusercontent.com/78616272/160510834-5dc911ff-731b-4d16-91e5-40cb2a893228.png)
 
+PC2
+
+![image](https://user-images.githubusercontent.com/78616272/160510994-7458d53d-4867-4921-9bb7-65c9e2a7c3ac.png)
+
+PC3
+
+![image](https://user-images.githubusercontent.com/78616272/160511199-c3ab815b-26b1-4e80-9fa4-4496ca9a7abf.png)
+
+PC4
+
+![image](https://user-images.githubusercontent.com/78616272/160511284-298a16a2-3262-4a23-a4e2-ca8a9ac0488e.png)
+
+PC5
+
+![image](https://user-images.githubusercontent.com/78616272/160511382-bc4033b1-5982-4e0a-86a0-afea22491976.png)
+
+PC6
+
+![image](https://user-images.githubusercontent.com/78616272/160511514-8f154847-c9cf-418d-9de8-56c7dab9feca.png)
+
+
+
+
+
