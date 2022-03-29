@@ -8,7 +8,7 @@ Switch 2 tambien tomo las configuraciones realizadas
 ![image](https://user-images.githubusercontent.com/78616272/160509869-bf171465-771a-4f7a-aec8-6a0e7e3bea4e.png)
 
 **Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los **
-**PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada y documente lo encontrado.**
+PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada y documente lo encontrado.**
 
 Para verificar esto ingresamos a la consola de comandos de cada pc y utilizamos el comando ipconfig para verificar que las direcciones quedaran 
 correctamente
