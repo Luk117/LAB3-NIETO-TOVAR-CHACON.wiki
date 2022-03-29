@@ -1,6 +1,8 @@
+# Verificaciones PUNTO 3 AL 5
 
-**Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los **
-PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada y documente lo encontrado.**
+
+
+### 3. Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada y documente lo encontrado.
 
 Para verificar esto ingresamos a la consola de comandos de cada pc y utilizamos el comando ipconfig para verificar que las direcciones quedaran 
 correctamente
@@ -31,9 +33,7 @@ PC6
 ![image](https://user-images.githubusercontent.com/78616272/160511514-8f154847-c9cf-418d-9de8-56c7dab9feca.png)
 
 
-**Verifique que se haya asignado correctamente las direcciones IP y que estén activas cada una de las
-interfaces del router R1. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada y
-**documente lo encontrado.**
+### 4.Verifique que se haya asignado correctamente las direcciones IP y que estén activas cada una de las interfaces del router R1. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada y documente lo encontrado.
 
 
 Se utiliza el comando sh ip int brief para visualizar la configuracion:
