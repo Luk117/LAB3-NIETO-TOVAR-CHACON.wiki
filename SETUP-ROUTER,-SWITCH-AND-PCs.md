@@ -54,6 +54,16 @@ Save settings:
 
 
 
+PC configuration:
+
+Se asigno la ip y los datos correspondientes de cada equipo segun la tabla dada usando el numero 4:
+
+![image](https://user-images.githubusercontent.com/78616272/160510557-065603c6-b93d-40cd-ba4d-32f984a35aae.png)
+
+
+El ejemplo en esta imagen es con el equipo PC1, asi como se realizo con este dispositivo con su IP se realizo en los otros con sus respectivas direcciones
+
+![image](https://user-images.githubusercontent.com/78616272/160510525-9a710807-7efb-4917-a0af-4bac44c8c920.png)
 
 
 
