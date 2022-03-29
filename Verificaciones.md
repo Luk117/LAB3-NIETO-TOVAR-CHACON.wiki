@@ -1,11 +1,3 @@
-Router 1 tomo las configuraciones de ip como se evidencia aca
-
-![image](https://user-images.githubusercontent.com/78616272/160509817-98cf2acc-5784-4add-b942-c96f046d79d4.png)
-
-
-Switch 2 tambien tomo las configuraciones realizadas
-
-![image](https://user-images.githubusercontent.com/78616272/160509869-bf171465-771a-4f7a-aec8-6a0e7e3bea4e.png)
 
 **Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los **
 PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada y documente lo encontrado.**
@@ -39,6 +31,24 @@ PC6
 ![image](https://user-images.githubusercontent.com/78616272/160511514-8f154847-c9cf-418d-9de8-56c7dab9feca.png)
 
 
+**Verifique que se haya asignado correctamente las direcciones IP y que estén activas cada una de las
+interfaces del router R1. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada y
+**documente lo encontrado.**
 
+
+Se utiliza el comando sh ip int brief para visualizar la configuracion:
+
+![image](https://user-images.githubusercontent.com/78616272/160512477-68ebf08a-ab3c-4c88-b616-b0488d345ec4.png)
+
+
+
+Router 1 tomo las configuraciones de ip como se evidencia aca
+
+![image](https://user-images.githubusercontent.com/78616272/160509817-98cf2acc-5784-4add-b942-c96f046d79d4.png)
+
+
+Switch 2 tambien tomo las configuraciones realizadas
+
+![image](https://user-images.githubusercontent.com/78616272/160509869-bf171465-771a-4f7a-aec8-6a0e7e3bea4e.png)
 
 
